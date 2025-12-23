@@ -1,0 +1,47 @@
+MPLINK 4.48, Linker
+Linker Map File - Created Sun May 07 01:16:07 2023
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x00007a
+  .config_2007_EIGHTLED.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00003c      
+                            0x002007    0x002007      
+            62 out of 1158 program addresses used, program memory utilization is 5%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    BLINK   0x000019    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    DELAY   0x000030    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP1   0x000036    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP2   0x000034    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP3   0x000032    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    START   0x000000    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                     STOP   0x000010    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                   SWITCH   0x00000d    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    START   0x000000    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                   SWITCH   0x00000d    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                     STOP   0x000010    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    BLINK   0x000019    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    DELAY   0x000030    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP3   0x000032    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP2   0x000034    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+                    LOOP1   0x000036    program     static C:\Users\lefazo\Documents\CATF16D ASSIGNMENT\Proteus Circuit Files\Proteus Circuit Files\eightLED.asm
+
+
